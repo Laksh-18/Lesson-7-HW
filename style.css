@@ -1,0 +1,32 @@
+/* global css */
+* {
+    font-size: 30px;
+    font-weight: 500;
+    font-family: Georgia, 'Times New Roman', Times, serif, serif;
+}
+
+/* External CSS */
+h3 {
+    color: blueviolet;
+}
+
+/* element selector */
+h4 {
+    color: palevioletred;
+}
+
+/* class selector */
+.myclass {
+    color: lightseagreen;
+}
+
+/* id selector */
+#myid {
+    color: darkslateblue;
+}
+
+/* group selector */
+h5,
+p {
+    color: rgb(128, 0, 62);
+}
